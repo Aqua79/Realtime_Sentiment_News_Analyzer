@@ -281,4 +281,4 @@ Contributions are welcome! If you have suggestions, bug reports, or want to add 
 * Push to the branch (git push origin feature/YourAmazingFeature).
 * Open a Pull Request.
 
-This Project is Co Authored by me, The Owner of the project is mr-veyrion
+The Owner of the project is mr-veyrion and is Co Authored by Aqua79 (Myself) 
